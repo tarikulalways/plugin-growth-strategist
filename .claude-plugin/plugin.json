@@ -1,0 +1,10 @@
+{
+  "name": "plugin-growth-strategist",
+  "displayName": "Plugin Growth Strategist",
+  "version": "1.0.0",
+  "description": "Approval-driven growth research for WordPress plugins: competitor and customer research, product validation, website content-gap audit, conversion and SEO strategy, then controlled implementation.",
+  "homepage": "https://github.com/tarikulalways/plugin-growth-strategist",
+  "repository": "https://github.com/tarikulalways/plugin-growth-strategist",
+  "license": "MIT",
+  "keywords": ["wordpress", "plugin", "growth", "seo", "conversion", "competitor-research"]
+}

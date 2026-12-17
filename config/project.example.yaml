@@ -1,0 +1,30 @@
+# Copy of this file becomes growth/config/project.yaml on setup.
+# NEVER put tokens, passwords or OAuth secrets here. Paths and URLs only.
+project:
+  name: ""                 # product / brand name
+  niche: ""                # e.g. "WooCommerce stock notifications"
+  target_customers: ""     # filled/confirmed by /init from the code and website
+plugins:
+  free:
+    repo_path: ""          # absolute path to the free plugin repository
+    wporg_slug: ""         # wordpress.org slug, if listed
+  pro:
+    repo_path: ""          # absolute path, or empty if Pro lives in the same repo
+website:
+  url: ""
+  repo_path: ""
+competitors:               # /init proposes, /market-research confirms
+  - name: ""
+    type: direct           # direct | indirect
+    website: ""
+    wporg_slug: ""
+research:
+  review_sample_target: 40     # reviews per competitor when available
+  stale_after_days: 30
+analytics:
+  ga4_property_id: ""      # id only, no credentials. Access is checked by /init
+access:                    # filled by /init from what was actually verified
+  browser: unknown
+  web_search: unknown
+  ga4: unknown
+  backlink_data: unavailable

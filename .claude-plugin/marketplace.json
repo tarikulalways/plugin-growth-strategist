@@ -1,0 +1,11 @@
+{
+  "name": "plugin-growth-strategist",
+  "owner": { "name": "tarikulalways" },
+  "plugins": [
+    {
+      "name": "plugin-growth-strategist",
+      "source": "./",
+      "description": "Approval-driven growth research and website optimisation for WordPress plugins."
+    }
+  ]
+}
